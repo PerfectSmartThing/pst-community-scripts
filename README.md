@@ -88,20 +88,14 @@ Specific requirements may vary depending on the selected script.
 📁 Repository Structure
 
 pst-community-scripts/
-│
 ├── install.sh
-│
 ├── lib/
 │   └── common.sh
-│
 ├── scripts/
 │   └── install-openthai.sh
-│
 ├── payload/
 │   └── server.py
-│
 ├── docs/
-│
 ├── LICENSE
 └── README.md
 
@@ -228,20 +222,14 @@ bash -c "$(curl -fsSL https://raw.githubusercontent.com/PerfectSmartThing/pst-co
 📁 โครงสร้าง Repository
 
 pst-community-scripts/
-│
 ├── install.sh
-│
 ├── lib/
 │   └── common.sh
-│
 ├── scripts/
 │   └── install-openthai.sh
-│
 ├── payload/
 │   └── server.py
-│
 ├── docs/
-│
 ├── LICENSE
 └── README.md
 
