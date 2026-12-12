@@ -41,7 +41,7 @@ BANNER
 
       cat <<'MENU'
   1) System information (diagnostic)
-  2) OpenThai STT + Wyoming (coming soon)
+  2) OpenThai STT + Wyoming
   Q) Quit
 
 MENU
@@ -54,9 +54,12 @@ MENU
           read -r -p "Press Enter to continue..." _
           ;;
         2)
-          log_warn "OpenThai STT + Wyoming installer is not released yet."
-          read -r -p "Press Enter to continue..." _
-          ;;
+          if [[ "${EUID}" -ne 0 ]]; then
+            log_warn "Please run PST Community Scripts as root to install OpenThai."
+          else
+            "${PST_ROOT}/scripts/install-openthai.sh" || log_warn "OpenThai installer exited with an error."
+          fi
+          read -r -p "Press Enter to return to Main Menu..." _ ;;
         q)
           exit 0
           ;;
